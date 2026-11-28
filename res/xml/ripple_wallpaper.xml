@@ -1,0 +1,3 @@
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:thumbnail="@drawable/ripple_icon"
+    android:settingsActivity="local.ripple.wallpaper.WallpaperActivity" />

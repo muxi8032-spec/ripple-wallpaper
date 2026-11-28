@@ -1,0 +1,37 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.ripple.wallpaper" android:versionCode="12" android:versionName="1.9.2">
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+    <uses-feature android:name="android.software.live_wallpaper" android:required="true" />
+    <application android:label="水波壁纸" android:icon="@drawable/ripple_icon"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".WallpaperActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".PreviewActivity" android:exported="false" />
+        <service android:name=".RippleWallpaperService" android:label="水波壁纸"
+            android:permission="android.permission.BIND_WALLPAPER" android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/ripple_wallpaper" />
+        </service>
+    </application>
+</manifest>
+
+
+
+
+
+
+
+
+
+
+
+
+
