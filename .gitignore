@@ -1,0 +1,8 @@
+/build/
+/out/
+*.jks
+*.keystore
+*.idsig
+/local.properties
+/.idea/
+/水波壁纸.apk
